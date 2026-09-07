@@ -1,1 +1,26 @@
-Welcome to the sightings wiki!
+# Sightings — DCA75 Workbench
+
+Sightings is a free companion app for the **Peak Atlas DCA75 (DCA Pro)** semiconductor analyser. It connects over USB, runs identify tests and curve sweeps, and keeps every reading in a local database so parts can be compared, binned and matched.
+
+**Platforms:** macOS, Linux (x86‑64), Android (phones and tablets with USB host).
+
+## Start here
+
+1. [Installation](Installation) — macOS, Linux, Android
+2. [First steps](First-Steps) — connect, identify, drafts, tagging
+3. [Curves](Curves) — the five sweeps and the leakage sweep
+4. [DCA55‑equivalent and leakage measurements](Extra-Measurements)
+5. [Parts, bins and matching](Parts-and-Bins)
+6. [Troubleshooting](Troubleshooting)
+7. [Data, backup and export](Data-and-Backup)
+8. [Building from source](Building-from-Source)
+
+## Downloads
+
+Ready‑made builds are on the [Releases page](https://github.com/drlholloway/sightings/releases).
+
+## Safety
+
+Sightings never writes to the unit's firmware, calibration or serial number; those commands cannot even be constructed in its protocol library. Every error path returns the unit to its leads‑safe state.
+
+*Not affiliated with Peak Electronic Design Ltd. Peak Atlas, DCA Pro and DCA75 are their trademarks.*
