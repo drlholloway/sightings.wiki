@@ -1,6 +1,6 @@
 # Sightings — DCA75 Workbench
 
-Sightings is a free companion app for the **Peak Atlas DCA75 (DCA Pro)** semiconductor analyser. It connects over USB, runs identify tests and curve sweeps, and keeps every reading in a local database so parts can be compared, binned and matched.
+Sightings is a free companion app for the **Peak Atlas DCA75 (DCA Pro)** semiconductor analyzer. It connects over USB, runs identify tests and curve sweeps, and keeps every reading in a local database so parts can be compared, binned and matched.
 
 **Platforms:** macOS, Linux (x86‑64), Android (phones and tablets with USB host).
 

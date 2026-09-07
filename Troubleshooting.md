@@ -6,7 +6,7 @@
 
 **Android: no permission dialog / "permission denied".** Unplug and replug the unit and accept the dialog. If the unit's screen never lights, the phone is not supplying enough power over OTG; keep the AAA battery in or use a powered OTG hub.
 
-**macOS: "cannot be opened because the developer cannot be verified".** The build is not notarised. System Settings → Privacy & Security → **Open Anyway** (older macOS: right‑click → Open), once.
+**macOS: "cannot be opened because the developer cannot be verified".** The build is not notarized. System Settings → Privacy & Security → **Open Anyway** (older macOS: right‑click → Open), once.
 
 **The app says the device is busy.** Another program holds the unit: Peak's own app, or a browser tab running a WebUSB client. Close it.
 

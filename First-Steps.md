@@ -11,14 +11,14 @@ The unit powers itself off after a few minutes idle. Press its button or replug 
 Clip a component into the red, green and blue leads (any order) and press **Test**. The result card shows:
 
 - the component type and flags (NPN/PNP, silicon/germanium, Darlington, body diode…);
-- the **pinout by lead colour**, exactly as on the unit's display;
+- the **pinout by lead color**, exactly as on the unit's display;
 - all measured parameters.
 
 The unit is silent for the few seconds a test takes; that is normal.
 
 ### Drafts
 
-A test started with the **button on the unit** appears as a **draft**: the same card with **Save** and **Discard** buttons. Tag it, then save it (Enter) or discard it (Backspace). Several drafts queue in a tray so you can work through a bag of parts. Tests started from the app's Test button are saved immediately. Both behaviours can be swapped in Settings.
+A test started with the **button on the unit** appears as a **draft**: the same card with **Save** and **Discard** buttons. Tag it, then save it (Enter) or discard it (Backspace). Several drafts queue in a tray so you can work through a bag of parts. Tests started from the app's Test button are saved immediately. Both behaviors can be swapped in Settings.
 
 ## Tagging
 

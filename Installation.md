@@ -5,7 +5,7 @@ Download the build for your platform from the [Releases page](https://github.com
 ## macOS
 
 1. Unzip `sightings-macos-<version>.zip` and drag `Sightings.app` to Applications.
-2. The build is not yet notarised, so the first launch is refused. Open **System Settings → Privacy & Security**, scroll down and click **Open Anyway** (older macOS: right‑click the app and choose **Open**). This is a one‑time step.
+2. The build is not yet notarized, so the first launch is refused. Open **System Settings → Privacy & Security**, scroll down and click **Open Anyway** (older macOS: right‑click the app and choose **Open**). This is a one‑time step.
 3. Plug in the DCA75. No driver is needed; the app connects automatically.
 
 Works on Apple silicon and Intel Macs. `libusb` is bundled inside the app.
