@@ -12,13 +12,26 @@ Works on Apple silicon and Intel Macs. `libusb` is bundled inside the app.
 
 ## Linux (x86‑64)
 
-1. Extract `sightings-linux-x64-<version>.tar.gz` anywhere, e.g. `~/Apps/sightings`.
-2. Install the udev rule once so your user can open the unit without root:
+Two builds are on the Releases page. Either way, install the **udev rule** once so your user can open the unit without root (Flatpak cannot do this for you):
 
-       sudo cp 60-dca75.rules /etc/udev/rules.d/
-       sudo udevadm control --reload && sudo udevadm trigger
+    sudo curl -o /etc/udev/rules.d/60-dca75.rules https://raw.githubusercontent.com/drlholloway/sightings/main/packaging/linux/60-dca75.rules
+    sudo udevadm control --reload && sudo udevadm trigger
 
-3. Plug in (or replug) the unit and run `./workbench`.
+Then plug in (or replug) the unit.
+
+### Flatpak (recommended, from 0.3.1)
+
+Brings its own GTK and libusb, so nothing else to install.
+
+    flatpak remote-add --user --if-not-exists flathub https://dl.flathub.org/repo/flathub.flatpakrepo
+    flatpak install --user sightings-linux-x64-<version>.flatpak
+
+Sightings then appears in your app menu, or run `flatpak run dev.laneholloway.Sightings`. The app has raw USB access (`--device=all`), which the DCA75 needs. Data lives under `~/.var/app/dev.laneholloway.Sightings/`.
+
+### Tarball
+
+1. Extract `sightings-linux-x64-<version>.tar.gz` anywhere, e.g. `~/Apps/sightings` (the udev rule is included in the archive too).
+2. Run `./workbench`.
 
 Needs GTK 3 and `libusb-1.0` from your distribution (Debian/Ubuntu: `sudo apt install libgtk-3-0 libusb-1.0-0`; Fedora: `sudo dnf install gtk3 libusb1`). Verified on Pop!_OS.
 
