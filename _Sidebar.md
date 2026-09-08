@@ -5,6 +5,7 @@
 - [Curves](Curves)
 - [Extra measurements](Extra-Measurements)
 - [Parts and bins](Parts-and-Bins)
+- [Pedal Builder](Pedal-Builder)
 - [Troubleshooting](Troubleshooting)
 - [Data and backup](Data-and-Backup)
 - [Building from source](Building-from-Source)
