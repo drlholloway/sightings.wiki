@@ -15,6 +15,10 @@ Sightings is a free companion app for the **Peak Atlas DCA75 (DCA Pro)** semicon
 7. [Data, backup and export](Data-and-Backup)
 8. [Building from source](Building-from-Source)
 
+## No DCA75 yet?
+
+Turn on **Demo device** in Settings to try everything against a simulated unit built from real measurements. See [First steps](First-Steps#no-unit-yet-demo-device).
+
 ## Downloads
 
 Ready‑made builds are on the [Releases page](https://github.com/drlholloway/sightings/releases).
