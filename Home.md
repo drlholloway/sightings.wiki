@@ -11,10 +11,10 @@ Sightings is a free companion app for the **Peak Atlas DCA75 (DCA Pro)** semicon
 3. [Curves](Curves) — the five sweeps and the leakage sweep
 4. [DCA55‑equivalent and leakage measurements](Extra-Measurements)
 5. [Parts, bins and matching](Parts-and-Bins)
-5b. [Pedal Builder](Pedal-Builder) — which circuits and positions a part is valid for
-6. [Troubleshooting](Troubleshooting)
-7. [Data, backup and export](Data-and-Backup)
-8. [Building from source](Building-from-Source)
+6. [Pedal Builder](Pedal-Builder) — which circuits and positions a part is valid for
+7. [Troubleshooting](Troubleshooting)
+8. [Data, backup and export](Data-and-Backup)
+9. [Building from source](Building-from-Source)
 
 ## No DCA75 yet?
 

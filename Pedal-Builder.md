@@ -1,10 +1,10 @@
 # Pedal Builder
 
-Turn on **Pedal Builder** in Settings to get two things:
+Turn on **Pedal Builder** in Settings to get two things. Available from version 0.3.0.
 
 ## The Circuits tab
 
-A list of classic pedal circuits, each with its transistor and diode positions and the accepted ranges:
+A **Circuits** item appears in the navigation between Parts and Settings. It lists classic pedal circuits, each with its transistor and diode positions and the accepted ranges:
 
 | Circuit | Positions | Judged on |
 |---|---|---|

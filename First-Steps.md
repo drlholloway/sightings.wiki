@@ -33,8 +33,10 @@ After a saved identify the app can run extra measurements automatically (Setting
 - **DCA55‑equivalent** figures for transistors;
 - **reverse leakage** for diodes and for a transistor's collector–base junction.
 
-See [Extra measurements](Extra-Measurements).
+See [Extra measurements](Extra-Measurements). With **Pedal Builder** on (Settings), each transistor and diode reading also shows which classic circuit positions it is valid for; see [Pedal Builder](Pedal-Builder).
 
 ## No unit yet? Demo device
+
+*Available from version 0.3.0.*
 
 Settings → **Demo device** runs the app against a simulated DCA75 built from real captured parts (a 2N5088, an MP40A germanium PNP, a J201, a silicon diode and a germanium diode). Identify, unit‑button drafts, every sweep and the follow‑up measurements all work. A banner shows which part is "clipped in", with **Press unit button** and **Next part** controls. Demo readings are recorded under a demo session; **Delete demo readings** in Settings removes them all.
