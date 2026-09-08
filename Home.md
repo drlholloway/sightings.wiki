@@ -24,6 +24,10 @@ Turn on **Demo device** in Settings to try everything against a simulated unit b
 
 Ready‑made builds are on the [Releases page](https://github.com/drlholloway/sightings/releases).
 
+## Support the project
+
+Sightings is free. If you find it helpful, consider [buying me a coffee](https://buymeacoffee.com/drlholloway).
+
 ## Safety
 
 Sightings never writes to the unit's firmware, calibration or serial number; those commands cannot even be constructed in its protocol library. Every error path returns the unit to its leads‑safe state.
