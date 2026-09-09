@@ -25,4 +25,8 @@ With Pedal Builder on, every transistor and diode reading gets a card listing th
 
 Type, polarity and material are checked first: an NPN silicon part is never offered a germanium PNP slot. Diode material is inferred from Vf (below about 0.5 V is germanium, above 1.2 V is an LED).
 
-Not yet built: pair suggestions (best Q1+Q2 sets from a bin) and tagging a reading with an intended role; see issue #3.
+## Setting parts aside for a role
+
+To mark a reading for a position, put the role in its **label** (for example `FF Q2` or `TB3 Q3`) when you tag it. The History search box matches labels, so searching for `FF Q2` lists everything set aside for that slot, and the label shows on the reading's row and card. There is no separate role field; the label is the role tag.
+
+Not yet built: pair suggestions (best Q1+Q2 sets from a bin by the gain‑ratio rule). Until then, the bin page's closest‑match search and the Pedal circuits card on each reading are the tools for hand‑picking a pair.
