@@ -22,7 +22,9 @@ Turn on **Demo device** in Settings to try everything against a simulated unit b
 
 ## Downloads
 
-Ready‑made builds are on the [Releases page](https://github.com/drlholloway/sightings/releases).
+Ready‑made builds are on the [Releases page](https://github.com/drlholloway/sightings/releases). Current release: **0.3.2** (2026‑09‑08). Every release's notes are also collected in the [changelog](https://github.com/drlholloway/sightings/blob/main/CHANGELOG.md).
+
+**0.3.2** is a maintenance release: all dependencies and build actions brought current via Dependabot, including an upstream file‑picker fix for a path‑traversal bug in Android content‑provider paths (used by Restore), and a fix for macOS builds that had lost their entitlements, which stopped the Backup and Restore dialogs from opening. Upgrade if Backup or Restore did nothing on macOS.
 
 ## Support the project
 

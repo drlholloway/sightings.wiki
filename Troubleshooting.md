@@ -8,6 +8,8 @@
 
 **macOS: "cannot be opened because the developer cannot be verified".** The build is not notarized. System Settings → Privacy & Security → **Open Anyway** (older macOS: right‑click → Open), once.
 
+**macOS: Backup or Restore does nothing.** Builds before 0.3.2 were re‑signed without their entitlements, so the file dialog was refused. Install 0.3.2 or newer from the [Releases page](https://github.com/drlholloway/sightings/releases).
+
 **The app says the device is busy.** Another program holds the unit: Peak's own app, or a browser tab running a WebUSB client. Close it.
 
 **A test times out.** The unit does not talk over USB while it runs a test (about 3–4 s). The app waits up to 15 s; if it still times out, replug the unit.

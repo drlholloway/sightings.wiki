@@ -35,6 +35,10 @@ Sightings then appears in your app menu, or run `flatpak run dev.laneholloway.Si
 
 Needs GTK 3 and `libusb-1.0` from your distribution (Debian/Ubuntu: `sudo apt install libgtk-3-0 libusb-1.0-0`; Fedora: `sudo dnf install gtk3 libusb1`). Verified on Pop!_OS.
 
+## Upgrading
+
+Your data is kept on every platform. macOS: replace `Sightings.app` in Applications. Flatpak: `flatpak install --user` the new file, it updates in place. Tarball: extract over the old directory. Android: open the new APK; it installs over the existing app because releases are signed with the same key.
+
 ## Android
 
 1. Download `sightings-android-<version>.apk` on the phone and open it. Allow installs from the browser when asked.
