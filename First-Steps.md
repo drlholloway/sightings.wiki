@@ -18,7 +18,7 @@ The unit is silent for the few seconds a test takes; that is normal.
 
 ### Drafts
 
-A test started with the **button on the unit** appears as a **draft**: the same card with **Save** and **Discard** buttons. Tag it, then save it (Enter) or discard it (Backspace). Several drafts queue in a tray so you can work through a bag of parts. Tests started from the app's Test button are saved immediately. Both behaviors can be swapped in Settings.
+A test started with the **button on the unit** appears as a **draft**: the same card with **Save** and **Discard** buttons. Tag it, then save it (Enter) or discard it (Backspace). Several drafts queue in a tray so you can work through a bag of parts. Tests started from the app's Test button are saved immediately. Both behaviors can be swapped in Settings. Drafts live in memory only: quitting the app discards any that are still unsaved, without asking.
 
 ## Tagging
 

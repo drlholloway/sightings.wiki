@@ -12,14 +12,21 @@ Works on Apple silicon and Intel Macs. `libusb` is bundled inside the app.
 
 ## Linux (x86‑64)
 
-Two builds are on the Releases page. Either way, install the **udev rule** once so your user can open the unit without root (Flatpak cannot do this for you):
+Three builds are on the Releases page. Whichever you pick, install the **udev rule** once so your user can open the unit without root (Flatpak cannot do this for you):
 
     sudo curl -o /etc/udev/rules.d/60-dca75.rules https://raw.githubusercontent.com/drlholloway/sightings/main/packaging/linux/60-dca75.rules
     sudo udevadm control --reload && sudo udevadm trigger
 
 Then plug in (or replug) the unit.
 
-### Flatpak (recommended, from 0.3.1)
+### AppImage (single file, from 0.3.3)
+
+    chmod +x sightings-linux-x64-<version>.AppImage
+    ./sightings-linux-x64-<version>.AppImage
+
+`libusb` is bundled; GTK 3 comes from your distribution (installed on any desktop). If it refuses to start with a FUSE error, install `libfuse2` (Ubuntu 22.04 and newer: `sudo apt install libfuse2`) or run it with `--appimage-extract-and-run`. Data lives in `~/.local/share/dev.laneholloway.workbench/`, the same place as the tarball build.
+
+### Flatpak (from 0.3.1)
 
 Brings its own GTK and libusb, so nothing else to install.
 
