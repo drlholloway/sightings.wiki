@@ -4,6 +4,10 @@ Sightings is a free companion app for the **Peak Atlas DCA75 (DCA Pro)** semicon
 
 **Platforms:** macOS, Linux (x86‑64: AppImage, Flatpak or tarball), Android (phones and tablets with USB host).
 
+![The Identify tab: a saved 2N5088 reading with its pinout, parameters and where it falls in its bin](images/identify-reading.png)
+
+*Screenshots on this wiki come from the built‑in demo device, so the numbers are simulated; the layout is the real thing.*
+
 ## Start here
 
 1. [Installation](Installation) — macOS, Linux, Android

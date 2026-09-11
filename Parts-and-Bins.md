@@ -8,4 +8,12 @@ The **Parts** tab lists parts with their reading and bin counts. A part or bin p
 - a histogram for the selected parameter;
 - the member readings sorted by that parameter — tap one to see its **closest matches**, useful for matching transistor pairs.
 
+![A bin page: statistics table, hFE histogram and the members sorted by hFE](images/bin.png)
+
+Nine 2N5088s in one bin. Tick a parameter to plot its histogram; the chips underneath are the members sorted by that parameter, with the reading's label (here `FF Q2`) shown on the chip.
+
+![A reading's page with its tag fields](images/reading-detail.png)
+
+A reading's own page repeats the card, the tag fields and the session it was taken in, and lists any sweeps linked to it. **Use for curves** makes it the basis for the next sweep.
+
 **History** filters by type, part, bin, date, text, untagged and starred, supports bulk tagging and deletion, and exports CSV. A bin page exports its own CSV.

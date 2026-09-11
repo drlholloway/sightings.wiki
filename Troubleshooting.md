@@ -18,4 +18,6 @@
 
 **Something looks wrong with a reading.** Open **Log** (terminal icon in the header) to see every USB exchange with timing and errors, and export it as a `.dcalog` capture to attach to a bug report.
 
+![The USB log](images/log.png)
+
 **Where is my data?** See [Data and backup](Data-and-Backup).

@@ -2,6 +2,8 @@
 
 Both run automatically after a saved identify (switches in **Settings**) or on demand from their card under the result.
 
+![The DCA55‑equivalent and reverse‑leakage cards under a 2N5088 reading](images/reading-detail-cards.png)
+
 ## DCA55‑equivalent (transistors)
 
 The DCA75 tests hFE at about 5 mA collector current. The Peak **DCA55** tests at **Ic = 2.50 mA with Vce between 2 and 3 V** (from Peak's DCA55 user guide) and subtracts leakage, so its figures are lower for many parts, especially germanium. Sightings reproduces those conditions with the curve tracer: it holds Vce at 2.5 V, servos the base current until Ic reaches 2.50 mA, and reports

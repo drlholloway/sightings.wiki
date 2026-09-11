@@ -15,6 +15,8 @@ A **Circuits** item appears in the navigation between Parts and Settings. It lis
 | Big Muff Pi (silicon) | Q1–Q4 — NPN silicon | hFE |
 | Clipping diodes (silicon / germanium / LED) | D1/D2 | Vf, and reverse leakage for germanium |
 
+![The Circuits tab](images/circuits.png)
+
 Each circuit has an **active** switch (only active circuits are checked), and every min/max can be edited: type a value and press Enter. Edited circuits are marked, and **Reset to default** brings back the built‑in numbers (or **Reset all**). Each circuit cites where its numbers come from; they are the commonly quoted builder values, not gospel, which is why they are editable.
 
 Germanium gain lore comes from low‑current testers that subtract leakage (the DCA55 tests at 2.5 mA), so the germanium circuits judge gain by the **DCA55‑equivalent hFE** when it has been measured, and fall back to the DCA75's figure otherwise. Keep the *Also measure at DCA55 conditions* switch on for the best match.
@@ -22,6 +24,8 @@ Germanium gain lore comes from low‑current testers that subtract leakage (the 
 ## The Pedal circuits card
 
 With Pedal Builder on, every transistor and diode reading gets a card listing the active positions it is **valid for** (hover a chip to see each rule's value), and for positions of the right type that it misses, the first rule it fails — for example "Fuzz Face (germanium) · Q2: hFE (DCA55) 78.0 below 120".
+
+![The Pedal circuits card on a 2N5088 reading](images/identify-cards.png)
 
 Type, polarity and material are checked first: an NPN silicon part is never offered a germanium PNP slot. Diode material is inferred from Vf (below about 0.5 V is germanium, above 1.2 V is an LED).
 

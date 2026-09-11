@@ -11,6 +11,10 @@ The **Curves** tab runs sweeps on the last identified component. The list of swe
 | **PN junction I‑V** | any two leads | Forward (or reverse) current against voltage through the ~560 Ω sense path, up to 12 mA. |
 | **Reverse leakage I‑V** | any two leads | Reverse current with nA resolution through the 470 kΩ gate path; current can never exceed ~25 µA. Shows a zener's knee with the current then saturating. |
 
+![An Ic/Vce family on a 2N5088: five traces, one per base current](images/curves-icvce.png)
+
+![A forward PN‑junction sweep on a silicon diode](images/curves-diode.png)
+
 Press **Start**; the plot fills live and **Stop** cancels safely. Hover or touch the plot for a read‑out. **CSV** and **PNG** export the current traces.
 
 Sweeps are saved with the reading (tick *link to reading*), listed under the plot, and any saved sweep can be **overlaid** for comparison — for example the same family from several transistors in a bin.
