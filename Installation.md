@@ -24,11 +24,11 @@ Then plug in (or replug) the unit.
     chmod +x sightings-linux-x64-<version>.AppImage
     ./sightings-linux-x64-<version>.AppImage
 
-`libusb` is bundled; GTK 3 comes from your distribution (installed on any desktop). If it refuses to start with a FUSE error, install `libfuse2` (Ubuntu 22.04 and newer: `sudo apt install libfuse2`) or run it with `--appimage-extract-and-run`. Data lives in `~/.local/share/dev.laneholloway.workbench/`, the same place as the tarball build.
+`libusb` is bundled; GTK 3 comes from your distribution (installed on any desktop). From 0.3.4 the build targets GLib 2.72 or newer, so it runs on Ubuntu 22.04, Debian 12, Linux Mint 21, Pop!_OS 22.04 and anything later; 0.3.3 needed GLib 2.80. If it refuses to start with a FUSE error, install `libfuse2` (Ubuntu 22.04 and newer: `sudo apt install libfuse2`) or run it with `--appimage-extract-and-run`. Data lives in `~/.local/share/dev.laneholloway.workbench/`, the same place as the tarball build.
 
 ### Flatpak (from 0.3.1)
 
-Brings its own GTK and libusb, so nothing else to install.
+Brings its own GTK and libusb, so nothing else to install. (0.3.3's bundle was missing libusb and could not connect; fixed in 0.3.4.)
 
     flatpak remote-add --user --if-not-exists flathub https://dl.flathub.org/repo/flathub.flatpakrepo
     flatpak install --user sightings-linux-x64-<version>.flatpak
@@ -40,7 +40,7 @@ Sightings then appears in your app menu, or run `flatpak run dev.laneholloway.Si
 1. Extract `sightings-linux-x64-<version>.tar.gz` anywhere, e.g. `~/Apps/sightings` (the udev rule is included in the archive too).
 2. Run `./workbench`.
 
-Needs GTK 3 and `libusb-1.0` from your distribution (Debian/Ubuntu: `sudo apt install libgtk-3-0 libusb-1.0-0`; Fedora: `sudo dnf install gtk3 libusb1`). Verified on Pop!_OS.
+Needs GTK 3 with GLib 2.72 or newer and `libusb-1.0` from your distribution (Debian/Ubuntu: `sudo apt install libgtk-3-0 libusb-1.0-0`; Fedora: `sudo dnf install gtk3 libusb1`). Verified on Pop!_OS 24.04.
 
 ## Upgrading
 
