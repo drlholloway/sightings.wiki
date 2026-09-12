@@ -26,9 +26,9 @@ Turn on **Demo device** in Settings to try everything against a simulated unit b
 
 ## Downloads
 
-Ready‑made builds are on the [Releases page](https://github.com/drlholloway/sightings/releases). Current release: **0.3.3** (2026‑09‑09). Every release's notes are also collected in the [changelog](https://github.com/drlholloway/sightings/blob/main/CHANGELOG.md).
+Ready‑made builds are on the [Releases page](https://github.com/drlholloway/sightings/releases). Current release: **0.3.4** (2026‑09‑12). Every release's notes are also collected in the [changelog](https://github.com/drlholloway/sightings/blob/main/CHANGELOG.md).
 
-**0.3.3** adds outlier warnings to bin statistics and a Linux AppImage build. **0.3.2** was a maintenance release: all dependencies and build actions brought current via Dependabot, including an upstream file‑picker fix for a path‑traversal bug in Android content‑provider paths (used by Restore), and a fix for macOS builds that had lost their entitlements, which stopped the Backup and Restore dialogs from opening. Upgrade if Backup or Restore did nothing on macOS.
+**0.3.4** fixes the Linux builds: the AppImage and tarball now run on GLib 2.72+ distributions (Ubuntu 22.04 and later) and the Flatpak really bundles libusb; it also runs the DCA55 and leakage follow‑ups one after the other instead of colliding. **0.3.3** added outlier warnings to bin statistics and the AppImage build. **0.3.2** was a maintenance release: all dependencies and build actions brought current via Dependabot, including an upstream file‑picker fix for a path‑traversal bug in Android content‑provider paths (used by Restore), and a fix for macOS builds that had lost their entitlements, which stopped the Backup and Restore dialogs from opening. Upgrade if Backup or Restore did nothing on macOS.
 
 ## Support the project
 
