@@ -25,7 +25,7 @@
 The app can see the unit but may not open it, so the udev rule is not active for this plug‑in. Work through these in order:
 
 1. **Replug the unit.** The rule applies when the device is plugged in, not to a unit that was already connected before you installed it.
-2. **Check the rule is installed.** `cat /etc/udev/rules.d/60-dca75.rules` should print the `SUBSYSTEM=="usb", ATTR{idVendor}=="04d8"…` line. If it doesn't, run the install command from [Installation](Installation) (from the next release, also under **Settings → Linux USB access** with a copy button) and replug.
+2. **Check the rule is installed.** `cat /etc/udev/rules.d/60-dca75.rules` should print the `SUBSYSTEM=="usb", ATTR{idVendor}=="04d8"…` line. If it doesn't, run the install command from [Installation](Installation) (from 0.3.5, also under **Settings → Linux USB access** with a copy button) and replug.
 3. **Check the permissions took effect.** `lsusb -d 04d8:f8ca` shows the bus and device numbers, e.g. `Bus 001 Device 007`. Then `getfacl /dev/bus/usb/001/007` should list `user:<you>:rw-`.
 4. **No `user:<you>` entry?** `TAG+="uaccess"` grants access only to the user logged in at the machine's own screen (the active local seat). Over SSH, in a remote desktop, or on a system without systemd‑logind, use a group instead: change the end of the rule to `MODE="0660", GROUP="plugdev"`, run `sudo usermod -aG plugdev $USER`, log out and back in, reload udev (`sudo udevadm control --reload && sudo udevadm trigger`) and replug. Create the group first with `sudo groupadd plugdev` if it doesn't exist (Fedora, for one, has none).
 

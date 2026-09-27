@@ -16,9 +16,9 @@ Three builds are on the Releases page. Whichever you pick, install the **udev ru
 
     echo 'SUBSYSTEM=="usb", ATTR{idVendor}=="04d8", ATTR{idProduct}=="f8ca", MODE="0660", TAG+="uaccess"' | sudo tee /etc/udev/rules.d/60-dca75.rules >/dev/null && sudo udevadm control --reload && sudo udevadm trigger
 
-Then plug in (or replug) the unit. From the next release the same command is in the app under **Settings → Linux USB access** with a copy button, and in the "access denied" banner.
+Then plug in (or replug) the unit. From 0.3.5 the same command is in the app under **Settings → Linux USB access** with a copy button, and in the "access denied" banner.
 
-Prefer the file? `60-dca75.rules` is in the tarball, and from the next release it is also attached to every release. From the folder it is in:
+Prefer the file? `60-dca75.rules` is in the tarball, and from 0.3.5 it is also attached to every release. From the folder it is in:
 
     sudo cp 60-dca75.rules /etc/udev/rules.d/
     sudo udevadm control --reload && sudo udevadm trigger
