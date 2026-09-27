@@ -12,12 +12,18 @@ Works on Apple silicon and Intel Macs. `libusb` is bundled inside the app.
 
 ## Linux (x86‑64)
 
-Three builds are on the Releases page. Whichever you pick, install the **udev rule** once so your user can open the unit without root (Flatpak cannot do this for you):
+Three builds are on the Releases page. Whichever you pick, install the **udev rule** once so your user can open the unit without root. It goes on the host system, even for the Flatpak, which cannot install it for you. Paste this into a terminal; it writes the rule and reloads udev, with no file to download:
 
-    sudo curl -o /etc/udev/rules.d/60-dca75.rules https://raw.githubusercontent.com/drlholloway/sightings/main/packaging/linux/60-dca75.rules
+    echo 'SUBSYSTEM=="usb", ATTR{idVendor}=="04d8", ATTR{idProduct}=="f8ca", MODE="0660", TAG+="uaccess"' | sudo tee /etc/udev/rules.d/60-dca75.rules >/dev/null && sudo udevadm control --reload && sudo udevadm trigger
+
+Then plug in (or replug) the unit. From the next release the same command is in the app under **Settings → Linux USB access** with a copy button, and in the "access denied" banner.
+
+Prefer the file? `60-dca75.rules` is in the tarball, and from the next release it is also attached to every release. From the folder it is in:
+
+    sudo cp 60-dca75.rules /etc/udev/rules.d/
     sudo udevadm control --reload && sudo udevadm trigger
 
-Then plug in (or replug) the unit.
+Still "access denied" after replugging? See [Troubleshooting](Troubleshooting#linux-access-denied-or-permission-errors).
 
 ### AppImage (single file, from 0.3.3)
 
