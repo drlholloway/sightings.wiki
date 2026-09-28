@@ -27,8 +27,10 @@ Still "access denied" after replugging? See [Troubleshooting](Troubleshooting#li
 
 ### AppImage (single file, from 0.3.3)
 
-    chmod +x sightings-linux-x64-<version>.AppImage
-    ./sightings-linux-x64-<version>.AppImage
+    chmod +x Sightings-<version>-x86_64.AppImage
+    ./Sightings-<version>-x86_64.AppImage
+
+Up to 0.3.5 the file was called `sightings-linux-x64-<version>.AppImage`.
 
 `libusb` is bundled; GTK 3 comes from your distribution (installed on any desktop). From 0.3.4 the build targets GLib 2.72 or newer, so it runs on Ubuntu 22.04, Debian 12, Linux Mint 21, Pop!_OS 22.04 and anything later; 0.3.3 needed GLib 2.80. If it refuses to start with a FUSE error, install `libfuse2` (Ubuntu 22.04 and newer: `sudo apt install libfuse2`) or run it with `--appimage-extract-and-run`. Data lives in `~/.local/share/dev.laneholloway.workbench/`, the same place as the tarball build.
 
@@ -50,7 +52,7 @@ Needs GTK 3 with GLib 2.72 or newer and `libusb-1.0` from your distribution (Deb
 
 ## Upgrading
 
-Your data is kept on every platform. macOS: replace `Sightings.app` in Applications. Flatpak: `flatpak install --user` the new file, it updates in place. Tarball: extract over the old directory. Android: open the new APK; it installs over the existing app because releases are signed with the same key.
+Your data is kept on every platform. macOS: replace `Sightings.app` in Applications. Flatpak: `flatpak install --user` the new file, it updates in place. AppImage: from 0.3.6 the image carries update information, so [AppImageUpdate](https://github.com/AppImageCommunity/AppImageUpdate) and compatible tools update it in place (it downloads only the changed parts, using the `.zsync` file published with each release); 0.3.5 and older have none, so download 0.3.6 once by hand. Tarball: extract over the old directory. Android: open the new APK; it installs over the existing app because releases are signed with the same key.
 
 ## Android
 
