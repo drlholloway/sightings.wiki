@@ -15,7 +15,7 @@ The **Curves** tab runs sweeps on the last identified component. The list of swe
 
 ![A forward PN‑junction sweep on a silicon diode](images/curves-diode.png)
 
-Press **Start**; the plot fills live and **Stop** cancels safely. Hover or touch the plot for a read‑out. **CSV** and **PNG** export the current traces.
+Press **Start**; the plot fills live and **Stop** cancels safely. Hover over or touch the plot for a read‑out: it snaps to the nearest point on a trace and shows that trace's name and values beside the point and below the plot. **CSV** and **PNG** export the current traces, through a save dialog on the desktop and the share sheet on Android.
 
 Sweeps are saved with the reading (tick *link to reading*), listed under the plot, and any saved sweep can be **overlaid** for comparison — for example the same family from several transistors in a bin.
 
